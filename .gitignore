@@ -1,4 +1,7 @@
 # Ignore secret environment variables
+**/.env
+**/.env.*
+
 # Ignore virtual environments ANYWHERE in the tree
 **/prompt/
 **/venv/
