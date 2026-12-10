@@ -1,0 +1,24 @@
+# Ignore secret environment variables
+**/.env
+**/.env.*
+!.env.example
+
+# Ignore virtual environments ANYWHERE in the tree
+**/prompt/
+**/venv/
+**/env/
+**/.venv/
+**/rag/
+**/api/
+
+# Ignore local dependency snapshots and generated data
+**/req.txt
+**/requirements.txt
+**/*.pdf
+
+# Ignore Python cache files
+**/__pycache__/
+**/*.pyc
+
+# Ignore VS Code settings
+.vscode/
