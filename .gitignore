@@ -10,6 +10,7 @@
 **/.venv/
 **/rag/
 **/api/
+**/langgraph_env/
 
 # Ignore local dependency snapshots and generated data
 **/req.txt
