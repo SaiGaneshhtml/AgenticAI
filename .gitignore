@@ -11,9 +11,9 @@
 **/rag/
 **/api/
 
-# Ignore virtual-environment contents while explicitly allowing chat.py to be committed
+# Ignore virtual-environment contents while allowing Python source files to be committed
 **/langgraph_env/*
-!**/langgraph_env/chat.py
+!**/langgraph_env/*.py
 
 # Ignore local dependency snapshots and generated data
 **/req.txt
