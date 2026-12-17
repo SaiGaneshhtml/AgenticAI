@@ -14,6 +14,7 @@
 # Ignore virtual-environment contents while allowing Python source files to be committed
 **/langgraph_env/*
 !**/langgraph_env/*.py
+!**/langgraph_env/memory/
 
 # Ignore local dependency snapshots and generated data
 **/req.txt
